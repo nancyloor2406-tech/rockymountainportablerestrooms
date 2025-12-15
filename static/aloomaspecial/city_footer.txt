@@ -1,0 +1,47 @@
+    <br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 20px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">1. Are your portable toilets suitable for outdoor events or just construction?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">They’re suitable for both. Whether it’s a jobsite, picnic, or large gathering in Florida, Georgia, Arizona, and the entire United States, we provide units designed for the occasion.</p>
+                <h4 class="template4 palooma" style="font-size:large;">2. How soon can I have porta potty rental delivered in #State?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We offer same-day or next-day delivery in most areas in Florida, Georgia, Arizona, and the entire United States, depending on availability and access.</p>
+                <h4 class="template4 palooma" style="font-size:large;">3. What is included in the cost of portable toilet rental in #State?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Your rental includes delivery, pickup, and regular service if it’s a long-term job. Additional features or rapid delivery may affect the portable toilet rental cost in #State</p>
+                <h4 class="template4 palooma" style="font-size:large;">4. How are High Rise porta john rental units in #State cleaned?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">These units are typically brought down to ground level via crane or construction elevator for servicing. We coordinate closely with your site logistics team to clean your construction site porta potty near #State.</p>
+                <h4 class="template4 palooma" style="font-size:large;">5. Can I move the porta john trailer rental around #State myself?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes, these units are mounted on DOT-compliant trailers. You can safely transport the mobile toilet rental throughout #State to different job locations using a standard vehicle hitch.</p>
+                <div class="callalooma mx-auto"><a href="tel:888-341-5226">Click Here To Call Us (888) 341-5226</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+    
+    <br><br><br><br>
+    <div class="containeralooma">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">#State Insights: Population,<br> Zip Codes, Influence, and Service Areas</h2>
+        <p>aloomaidcontentscity</p>
+        <p style="color:black;">Zip Codes in #State that we also serve: <i>aloomaidzip</i></p>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Cities Close To #State That We Also Serve</h2>
+        <div class="row">
+            aloomaidcitycloseto
+        </div>
+        <br><br>
+        aloomaidembeddedmap
+        </section>
+    </div>
